@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  overflow: hidden;
+}
+
+@keyframes chaos-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 18px 6px rgba(239, 68, 68, 0.25);
+  }
+}
+
+@keyframes route-glow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px rgba(248, 250, 252, 0.55));
+  }
+  50% {
+    filter: drop-shadow(0 0 14px rgba(248, 250, 252, 0.85));
+  }
+}
+
+.animate-chaos-pulse {
+  animation: chaos-pulse 1.8s ease-in-out infinite;
+}
+
+.animate-route-glow {
+  animation: route-glow 2.4s ease-in-out infinite;
+}
+
+/* Strip default white MapLibre popup chrome for dark glassmorphism inspector */
+.santiago-popup .maplibregl-popup-content {
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+  border-radius: 0.75rem;
+}
+
+.santiago-popup .maplibregl-popup-tip {
+  border-top-color: rgba(2, 6, 23, 0.95) !important;
+}
+
+.santiago-popup .maplibregl-popup-close-button {
+  color: #94a3b8;
+  right: 8px;
+  top: 6px;
+  font-size: 16px;
+}
+
+.santiago-popup .maplibregl-popup-close-button:hover {
+  color: #f8fafc;
+  background: transparent;
+}

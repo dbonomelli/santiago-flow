@@ -1,0 +1,1925 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-13T16:47:13.920Z",
+    "source": "SYNTHETIC_FALLBACK",
+    "stationCount": 55,
+    "edgeCount": 126,
+    "routeCount": 7
+  },
+  "routes": {
+    "L1": {
+      "id": "L1",
+      "shortName": "L1",
+      "longName": "Línea 1 (San Pablo - Los Dominicos)",
+      "mode": "METRO",
+      "color": "#E1251B",
+      "shapes": [
+        [
+          [
+            -70.7231,
+            -33.4453
+          ],
+          [
+            -70.6861,
+            -33.4519
+          ],
+          [
+            -70.6788,
+            -33.4513
+          ],
+          [
+            -70.6606,
+            -33.4463
+          ],
+          [
+            -70.6536,
+            -33.4449
+          ],
+          [
+            -70.6483,
+            -33.4426
+          ],
+          [
+            -70.6448,
+            -33.4419
+          ],
+          [
+            -70.6398,
+            -33.4404
+          ],
+          [
+            -70.6344,
+            -33.4373
+          ],
+          [
+            -70.6258,
+            -33.4335
+          ],
+          [
+            -70.6186,
+            -33.4285
+          ],
+          [
+            -70.6136,
+            -33.4249
+          ],
+          [
+            -70.6094,
+            -33.4215
+          ],
+          [
+            -70.6016,
+            -33.4184
+          ]
+        ]
+      ]
+    },
+    "L2": {
+      "id": "L2",
+      "shortName": "L2",
+      "longName": "Línea 2 (Vespucio Norte - Hospital El Pino)",
+      "mode": "METRO",
+      "color": "#F59E0B",
+      "shapes": [
+        [
+          [
+            -70.6542,
+            -33.4331
+          ],
+          [
+            -70.6597,
+            -33.4383
+          ],
+          [
+            -70.6608,
+            -33.4465
+          ],
+          [
+            -70.6625,
+            -33.4533
+          ],
+          [
+            -70.6644,
+            -33.4614
+          ]
+        ]
+      ]
+    },
+    "L3": {
+      "id": "L3",
+      "shortName": "L3",
+      "longName": "Línea 3 (Plaza Quilicura - Fernando Castillo Velasco)",
+      "mode": "METRO",
+      "color": "#92400E",
+      "shapes": [
+        [
+          [
+            -70.654,
+            -33.4333
+          ],
+          [
+            -70.6502,
+            -33.4377
+          ],
+          [
+            -70.6481,
+            -33.4428
+          ],
+          [
+            -70.6507,
+            -33.4525
+          ],
+          [
+            -70.6373,
+            -33.459
+          ],
+          [
+            -70.6283,
+            -33.4533
+          ],
+          [
+            -70.6164,
+            -33.4535
+          ],
+          [
+            -70.6054,
+            -33.4543
+          ]
+        ]
+      ]
+    },
+    "L4": {
+      "id": "L4",
+      "shortName": "L4",
+      "longName": "Línea 4 (Tobalaba - Plaza de Puente Alto)",
+      "mode": "METRO",
+      "color": "#1D4ED8",
+      "shapes": [
+        [
+          [
+            -70.6014,
+            -33.4186
+          ],
+          [
+            -70.5912,
+            -33.4265
+          ],
+          [
+            -70.5844,
+            -33.4322
+          ],
+          [
+            -70.5784,
+            -33.4396
+          ],
+          [
+            -70.5742,
+            -33.4465
+          ],
+          [
+            -70.5711,
+            -33.4525
+          ]
+        ]
+      ]
+    },
+    "L5": {
+      "id": "L5",
+      "shortName": "L5",
+      "longName": "Línea 5 (Plaza de Maipú - Vicente Valdés)",
+      "mode": "METRO",
+      "color": "#15803D",
+      "shapes": [
+        [
+          [
+            -70.7233,
+            -33.4455
+          ],
+          [
+            -70.6808,
+            -33.4414
+          ],
+          [
+            -70.6687,
+            -33.4396
+          ],
+          [
+            -70.6595,
+            -33.4381
+          ],
+          [
+            -70.6504,
+            -33.4375
+          ],
+          [
+            -70.6422,
+            -33.4368
+          ],
+          [
+            -70.6346,
+            -33.4375
+          ],
+          [
+            -70.6317,
+            -33.4426
+          ],
+          [
+            -70.6305,
+            -33.4475
+          ],
+          [
+            -70.6285,
+            -33.4531
+          ]
+        ]
+      ]
+    },
+    "L6": {
+      "id": "L6",
+      "shortName": "L6",
+      "longName": "Línea 6 (Cerrillos - Los Leones)",
+      "mode": "METRO",
+      "color": "#EC4899",
+      "shapes": [
+        [
+          [
+            -70.6956,
+            -33.4832
+          ],
+          [
+            -70.6808,
+            -33.4782
+          ],
+          [
+            -70.6494,
+            -33.4733
+          ],
+          [
+            -70.6299,
+            -33.4673
+          ],
+          [
+            -70.6126,
+            -33.4631
+          ],
+          [
+            -70.6052,
+            -33.4545
+          ],
+          [
+            -70.6053,
+            -33.4417
+          ],
+          [
+            -70.6092,
+            -33.4217
+          ]
+        ]
+      ]
+    },
+    "B506": {
+      "id": "506",
+      "shortName": "506",
+      "longName": "Bus 506 (Corredor Alameda / Grecia)",
+      "mode": "BUS",
+      "color": "#94A3B8",
+      "shapes": [
+        [
+          [
+            -70.6785,
+            -33.4517
+          ],
+          [
+            -70.6602,
+            -33.4467
+          ],
+          [
+            -70.648,
+            -33.4429
+          ],
+          [
+            -70.6341,
+            -33.4378
+          ]
+        ]
+      ]
+    }
+  },
+  "nodes": {
+    "L1:SP": {
+      "id": "L1:SP",
+      "name": "San Pablo",
+      "lat": -33.4453,
+      "lng": -70.7231,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": true
+    },
+    "L1:USACH": {
+      "id": "L1:USACH",
+      "name": "Universidad de Santiago",
+      "lat": -33.4519,
+      "lng": -70.6861,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:EC": {
+      "id": "L1:EC",
+      "name": "Estación Central",
+      "lat": -33.4513,
+      "lng": -70.6788,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:LH": {
+      "id": "L1:LH",
+      "name": "Los Héroes",
+      "lat": -33.4463,
+      "lng": -70.6606,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": true
+    },
+    "L1:LM": {
+      "id": "L1:LM",
+      "name": "La Moneda",
+      "lat": -33.4449,
+      "lng": -70.6536,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:UCH": {
+      "id": "L1:UCH",
+      "name": "Universidad de Chile",
+      "lat": -33.4426,
+      "lng": -70.6483,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:SL": {
+      "id": "L1:SL",
+      "name": "Santa Lucía",
+      "lat": -33.4419,
+      "lng": -70.6448,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:UC": {
+      "id": "L1:UC",
+      "name": "Universidad Católica",
+      "lat": -33.4404,
+      "lng": -70.6398,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:BAQ": {
+      "id": "L1:BAQ",
+      "name": "Baquedano",
+      "lat": -33.4373,
+      "lng": -70.6344,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": true
+    },
+    "L1:SAL": {
+      "id": "L1:SAL",
+      "name": "Salvador",
+      "lat": -33.4335,
+      "lng": -70.6258,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:MM": {
+      "id": "L1:MM",
+      "name": "Manuel Montt",
+      "lat": -33.4285,
+      "lng": -70.6186,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:PV": {
+      "id": "L1:PV",
+      "name": "Pedro de Valdivia",
+      "lat": -33.4249,
+      "lng": -70.6136,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:LL": {
+      "id": "L1:LL",
+      "name": "Los Leones",
+      "lat": -33.4215,
+      "lng": -70.6094,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L1:TOB": {
+      "id": "L1:TOB",
+      "name": "Tobalaba",
+      "lat": -33.4184,
+      "lng": -70.6016,
+      "mode": "METRO",
+      "routes": [
+        "L1"
+      ],
+      "isTransferHub": false
+    },
+    "L2:CAL": {
+      "id": "L2:CAL",
+      "name": "Puente Cal y Canto",
+      "lat": -33.4331,
+      "lng": -70.6542,
+      "mode": "METRO",
+      "routes": [
+        "L2"
+      ],
+      "isTransferHub": false
+    },
+    "L2:SA": {
+      "id": "L2:SA",
+      "name": "Santa Ana",
+      "lat": -33.4383,
+      "lng": -70.6597,
+      "mode": "METRO",
+      "routes": [
+        "L2"
+      ],
+      "isTransferHub": true
+    },
+    "L2:LH": {
+      "id": "L2:LH",
+      "name": "Los Héroes",
+      "lat": -33.4465,
+      "lng": -70.6608,
+      "mode": "METRO",
+      "routes": [
+        "L2"
+      ],
+      "isTransferHub": true
+    },
+    "L2:TOES": {
+      "id": "L2:TOES",
+      "name": "Toesca",
+      "lat": -33.4533,
+      "lng": -70.6625,
+      "mode": "METRO",
+      "routes": [
+        "L2"
+      ],
+      "isTransferHub": false
+    },
+    "L2:PO": {
+      "id": "L2:PO",
+      "name": "Parque O’Higgins",
+      "lat": -33.4614,
+      "lng": -70.6644,
+      "mode": "METRO",
+      "routes": [
+        "L2"
+      ],
+      "isTransferHub": false
+    },
+    "L5:SP": {
+      "id": "L5:SP",
+      "name": "San Pablo",
+      "lat": -33.4455,
+      "lng": -70.7233,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": true
+    },
+    "L5:QN": {
+      "id": "L5:QN",
+      "name": "Quinta Normal",
+      "lat": -33.4414,
+      "lng": -70.6808,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:CUM": {
+      "id": "L5:CUM",
+      "name": "Cumming",
+      "lat": -33.4396,
+      "lng": -70.6687,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:SA": {
+      "id": "L5:SA",
+      "name": "Santa Ana",
+      "lat": -33.4381,
+      "lng": -70.6595,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": true
+    },
+    "L5:PA": {
+      "id": "L5:PA",
+      "name": "Plaza de Armas",
+      "lat": -33.4375,
+      "lng": -70.6504,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:BA": {
+      "id": "L5:BA",
+      "name": "Bellas Artes",
+      "lat": -33.4368,
+      "lng": -70.6422,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:BAQ": {
+      "id": "L5:BAQ",
+      "name": "Baquedano",
+      "lat": -33.4375,
+      "lng": -70.6346,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": true
+    },
+    "L5:PB": {
+      "id": "L5:PB",
+      "name": "Parque Bustamante",
+      "lat": -33.4426,
+      "lng": -70.6317,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:SI": {
+      "id": "L5:SI",
+      "name": "Santa Isabel",
+      "lat": -33.4475,
+      "lng": -70.6305,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L5:IRA": {
+      "id": "L5:IRA",
+      "name": "Irarrázaval",
+      "lat": -33.4531,
+      "lng": -70.6285,
+      "mode": "METRO",
+      "routes": [
+        "L5"
+      ],
+      "isTransferHub": false
+    },
+    "L3:CAL": {
+      "id": "L3:CAL",
+      "name": "Puente Cal y Canto",
+      "lat": -33.4333,
+      "lng": -70.654,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": true
+    },
+    "L3:PA": {
+      "id": "L3:PA",
+      "name": "Plaza de Armas",
+      "lat": -33.4377,
+      "lng": -70.6502,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": true
+    },
+    "L3:UCH": {
+      "id": "L3:UCH",
+      "name": "Universidad de Chile",
+      "lat": -33.4428,
+      "lng": -70.6481,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": true
+    },
+    "L3:PAL": {
+      "id": "L3:PAL",
+      "name": "Parque Almagro",
+      "lat": -33.4525,
+      "lng": -70.6507,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": false
+    },
+    "L3:MAT": {
+      "id": "L3:MAT",
+      "name": "Matta",
+      "lat": -33.459,
+      "lng": -70.6373,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": false
+    },
+    "L3:IRA": {
+      "id": "L3:IRA",
+      "name": "Irarrázaval",
+      "lat": -33.4533,
+      "lng": -70.6283,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": true
+    },
+    "L3:MEY": {
+      "id": "L3:MEY",
+      "name": "Monseñor Eyzaguirre",
+      "lat": -33.4535,
+      "lng": -70.6164,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": false
+    },
+    "L3:NUN": {
+      "id": "L3:NUN",
+      "name": "Ñuñoa",
+      "lat": -33.4543,
+      "lng": -70.6054,
+      "mode": "METRO",
+      "routes": [
+        "L3"
+      ],
+      "isTransferHub": true
+    },
+    "L4:TOB": {
+      "id": "L4:TOB",
+      "name": "Tobalaba",
+      "lat": -33.4186,
+      "lng": -70.6014,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": true
+    },
+    "L4:CC": {
+      "id": "L4:CC",
+      "name": "Cristóbal Colón",
+      "lat": -33.4265,
+      "lng": -70.5912,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": false
+    },
+    "L4:FB": {
+      "id": "L4:FB",
+      "name": "Francisco Bilbao",
+      "lat": -33.4322,
+      "lng": -70.5844,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": false
+    },
+    "L4:PG": {
+      "id": "L4:PG",
+      "name": "Príncipe de Gales",
+      "lat": -33.4396,
+      "lng": -70.5784,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": false
+    },
+    "L4:SB": {
+      "id": "L4:SB",
+      "name": "Simón Bolívar",
+      "lat": -33.4465,
+      "lng": -70.5742,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": false
+    },
+    "L4:PE": {
+      "id": "L4:PE",
+      "name": "Plaza Egaña",
+      "lat": -33.4525,
+      "lng": -70.5711,
+      "mode": "METRO",
+      "routes": [
+        "L4"
+      ],
+      "isTransferHub": false
+    },
+    "L6:CER": {
+      "id": "L6:CER",
+      "name": "Cerrillos",
+      "lat": -33.4832,
+      "lng": -70.6956,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:LV": {
+      "id": "L6:LV",
+      "name": "Lo Valledor",
+      "lat": -33.4782,
+      "lng": -70.6808,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:FRA": {
+      "id": "L6:FRA",
+      "name": "Franklin",
+      "lat": -33.4733,
+      "lng": -70.6494,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:NUB": {
+      "id": "L6:NUB",
+      "name": "Ñuble",
+      "lat": -33.4673,
+      "lng": -70.6299,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:EN": {
+      "id": "L6:EN",
+      "name": "Estadio Nacional",
+      "lat": -33.4631,
+      "lng": -70.6126,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:NUN": {
+      "id": "L6:NUN",
+      "name": "Ñuñoa",
+      "lat": -33.4545,
+      "lng": -70.6052,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": true
+    },
+    "L6:IS": {
+      "id": "L6:IS",
+      "name": "Inés de Suárez",
+      "lat": -33.4417,
+      "lng": -70.6053,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": false
+    },
+    "L6:LL": {
+      "id": "L6:LL",
+      "name": "Los Leones",
+      "lat": -33.4217,
+      "lng": -70.6092,
+      "mode": "METRO",
+      "routes": [
+        "L6"
+      ],
+      "isTransferHub": true
+    },
+    "B506:EC": {
+      "id": "B506:EC",
+      "name": "Parada Estación Central (506)",
+      "lat": -33.4517,
+      "lng": -70.6785,
+      "mode": "BUS",
+      "routes": [
+        "506"
+      ],
+      "isTransferHub": false
+    },
+    "B506:LH": {
+      "id": "B506:LH",
+      "name": "Parada Los Héroes (506)",
+      "lat": -33.4467,
+      "lng": -70.6602,
+      "mode": "BUS",
+      "routes": [
+        "506"
+      ],
+      "isTransferHub": false
+    },
+    "B506:UCH": {
+      "id": "B506:UCH",
+      "name": "Parada U. de Chile (506)",
+      "lat": -33.4429,
+      "lng": -70.648,
+      "mode": "BUS",
+      "routes": [
+        "506"
+      ],
+      "isTransferHub": false
+    },
+    "B506:BAQ": {
+      "id": "B506:BAQ",
+      "name": "Parada Plaza Italia (506)",
+      "lat": -33.4378,
+      "lng": -70.6341,
+      "mode": "BUS",
+      "routes": [
+        "506"
+      ],
+      "isTransferHub": false
+    }
+  },
+  "edges": [
+    {
+      "id": "L1:SP->L1:USACH",
+      "source": "L1:SP",
+      "target": "L1:USACH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:USACH->L1:SP",
+      "source": "L1:USACH",
+      "target": "L1:SP",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:USACH->L1:EC",
+      "source": "L1:USACH",
+      "target": "L1:EC",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:EC->L1:USACH",
+      "source": "L1:EC",
+      "target": "L1:USACH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:EC->L1:LH",
+      "source": "L1:EC",
+      "target": "L1:LH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LH->L1:EC",
+      "source": "L1:LH",
+      "target": "L1:EC",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LH->L1:LM",
+      "source": "L1:LH",
+      "target": "L1:LM",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LM->L1:LH",
+      "source": "L1:LM",
+      "target": "L1:LH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LM->L1:UCH",
+      "source": "L1:LM",
+      "target": "L1:UCH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:UCH->L1:LM",
+      "source": "L1:UCH",
+      "target": "L1:LM",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:UCH->L1:SL",
+      "source": "L1:UCH",
+      "target": "L1:SL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:SL->L1:UCH",
+      "source": "L1:SL",
+      "target": "L1:UCH",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:SL->L1:UC",
+      "source": "L1:SL",
+      "target": "L1:UC",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:UC->L1:SL",
+      "source": "L1:UC",
+      "target": "L1:SL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:UC->L1:BAQ",
+      "source": "L1:UC",
+      "target": "L1:BAQ",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:BAQ->L1:UC",
+      "source": "L1:BAQ",
+      "target": "L1:UC",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:BAQ->L1:SAL",
+      "source": "L1:BAQ",
+      "target": "L1:SAL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:SAL->L1:BAQ",
+      "source": "L1:SAL",
+      "target": "L1:BAQ",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:SAL->L1:MM",
+      "source": "L1:SAL",
+      "target": "L1:MM",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:MM->L1:SAL",
+      "source": "L1:MM",
+      "target": "L1:SAL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:MM->L1:PV",
+      "source": "L1:MM",
+      "target": "L1:PV",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:PV->L1:MM",
+      "source": "L1:PV",
+      "target": "L1:MM",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:PV->L1:LL",
+      "source": "L1:PV",
+      "target": "L1:LL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LL->L1:PV",
+      "source": "L1:LL",
+      "target": "L1:PV",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:LL->L1:TOB",
+      "source": "L1:LL",
+      "target": "L1:TOB",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L1:TOB->L1:LL",
+      "source": "L1:TOB",
+      "target": "L1:LL",
+      "routeId": "L1",
+      "type": "TRANSIT",
+      "travelTimeSec": 105
+    },
+    {
+      "id": "L2:CAL->L2:SA",
+      "source": "L2:CAL",
+      "target": "L2:SA",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:SA->L2:CAL",
+      "source": "L2:SA",
+      "target": "L2:CAL",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:SA->L2:LH",
+      "source": "L2:SA",
+      "target": "L2:LH",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:LH->L2:SA",
+      "source": "L2:LH",
+      "target": "L2:SA",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:LH->L2:TOES",
+      "source": "L2:LH",
+      "target": "L2:TOES",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:TOES->L2:LH",
+      "source": "L2:TOES",
+      "target": "L2:LH",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:TOES->L2:PO",
+      "source": "L2:TOES",
+      "target": "L2:PO",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L2:PO->L2:TOES",
+      "source": "L2:PO",
+      "target": "L2:TOES",
+      "routeId": "L2",
+      "type": "TRANSIT",
+      "travelTimeSec": 110
+    },
+    {
+      "id": "L3:CAL->L3:PA",
+      "source": "L3:CAL",
+      "target": "L3:PA",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:PA->L3:CAL",
+      "source": "L3:PA",
+      "target": "L3:CAL",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:PA->L3:UCH",
+      "source": "L3:PA",
+      "target": "L3:UCH",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:UCH->L3:PA",
+      "source": "L3:UCH",
+      "target": "L3:PA",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:UCH->L3:PAL",
+      "source": "L3:UCH",
+      "target": "L3:PAL",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:PAL->L3:UCH",
+      "source": "L3:PAL",
+      "target": "L3:UCH",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:PAL->L3:MAT",
+      "source": "L3:PAL",
+      "target": "L3:MAT",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:MAT->L3:PAL",
+      "source": "L3:MAT",
+      "target": "L3:PAL",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:MAT->L3:IRA",
+      "source": "L3:MAT",
+      "target": "L3:IRA",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:IRA->L3:MAT",
+      "source": "L3:IRA",
+      "target": "L3:MAT",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:IRA->L3:MEY",
+      "source": "L3:IRA",
+      "target": "L3:MEY",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:MEY->L3:IRA",
+      "source": "L3:MEY",
+      "target": "L3:IRA",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:MEY->L3:NUN",
+      "source": "L3:MEY",
+      "target": "L3:NUN",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L3:NUN->L3:MEY",
+      "source": "L3:NUN",
+      "target": "L3:MEY",
+      "routeId": "L3",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:TOB->L4:CC",
+      "source": "L4:TOB",
+      "target": "L4:CC",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:CC->L4:TOB",
+      "source": "L4:CC",
+      "target": "L4:TOB",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:CC->L4:FB",
+      "source": "L4:CC",
+      "target": "L4:FB",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:FB->L4:CC",
+      "source": "L4:FB",
+      "target": "L4:CC",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:FB->L4:PG",
+      "source": "L4:FB",
+      "target": "L4:PG",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:PG->L4:FB",
+      "source": "L4:PG",
+      "target": "L4:FB",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:PG->L4:SB",
+      "source": "L4:PG",
+      "target": "L4:SB",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:SB->L4:PG",
+      "source": "L4:SB",
+      "target": "L4:PG",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:SB->L4:PE",
+      "source": "L4:SB",
+      "target": "L4:PE",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L4:PE->L4:SB",
+      "source": "L4:PE",
+      "target": "L4:SB",
+      "routeId": "L4",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:SP->L5:QN",
+      "source": "L5:SP",
+      "target": "L5:QN",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:QN->L5:SP",
+      "source": "L5:QN",
+      "target": "L5:SP",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:QN->L5:CUM",
+      "source": "L5:QN",
+      "target": "L5:CUM",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:CUM->L5:QN",
+      "source": "L5:CUM",
+      "target": "L5:QN",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:CUM->L5:SA",
+      "source": "L5:CUM",
+      "target": "L5:SA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:SA->L5:CUM",
+      "source": "L5:SA",
+      "target": "L5:CUM",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:SA->L5:PA",
+      "source": "L5:SA",
+      "target": "L5:PA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:PA->L5:SA",
+      "source": "L5:PA",
+      "target": "L5:SA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:PA->L5:BA",
+      "source": "L5:PA",
+      "target": "L5:BA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:BA->L5:PA",
+      "source": "L5:BA",
+      "target": "L5:PA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:BA->L5:BAQ",
+      "source": "L5:BA",
+      "target": "L5:BAQ",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:BAQ->L5:BA",
+      "source": "L5:BAQ",
+      "target": "L5:BA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:BAQ->L5:PB",
+      "source": "L5:BAQ",
+      "target": "L5:PB",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:PB->L5:BAQ",
+      "source": "L5:PB",
+      "target": "L5:BAQ",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:PB->L5:SI",
+      "source": "L5:PB",
+      "target": "L5:SI",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:SI->L5:PB",
+      "source": "L5:SI",
+      "target": "L5:PB",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:SI->L5:IRA",
+      "source": "L5:SI",
+      "target": "L5:IRA",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L5:IRA->L5:SI",
+      "source": "L5:IRA",
+      "target": "L5:SI",
+      "routeId": "L5",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:CER->L6:LV",
+      "source": "L6:CER",
+      "target": "L6:LV",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:LV->L6:CER",
+      "source": "L6:LV",
+      "target": "L6:CER",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:LV->L6:FRA",
+      "source": "L6:LV",
+      "target": "L6:FRA",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:FRA->L6:LV",
+      "source": "L6:FRA",
+      "target": "L6:LV",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:FRA->L6:NUB",
+      "source": "L6:FRA",
+      "target": "L6:NUB",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:NUB->L6:FRA",
+      "source": "L6:NUB",
+      "target": "L6:FRA",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:NUB->L6:EN",
+      "source": "L6:NUB",
+      "target": "L6:EN",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:EN->L6:NUB",
+      "source": "L6:EN",
+      "target": "L6:NUB",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:EN->L6:NUN",
+      "source": "L6:EN",
+      "target": "L6:NUN",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:NUN->L6:EN",
+      "source": "L6:NUN",
+      "target": "L6:EN",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:NUN->L6:IS",
+      "source": "L6:NUN",
+      "target": "L6:IS",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:IS->L6:NUN",
+      "source": "L6:IS",
+      "target": "L6:NUN",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:IS->L6:LL",
+      "source": "L6:IS",
+      "target": "L6:LL",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "L6:LL->L6:IS",
+      "source": "L6:LL",
+      "target": "L6:IS",
+      "routeId": "L6",
+      "type": "TRANSIT",
+      "travelTimeSec": 115
+    },
+    {
+      "id": "B506:EC->B506:LH",
+      "source": "B506:EC",
+      "target": "B506:LH",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "B506:LH->B506:EC",
+      "source": "B506:LH",
+      "target": "B506:EC",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "B506:LH->B506:UCH",
+      "source": "B506:LH",
+      "target": "B506:UCH",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "B506:UCH->B506:LH",
+      "source": "B506:UCH",
+      "target": "B506:LH",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "B506:UCH->B506:BAQ",
+      "source": "B506:UCH",
+      "target": "B506:BAQ",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "B506:BAQ->B506:UCH",
+      "source": "B506:BAQ",
+      "target": "B506:UCH",
+      "routeId": "506",
+      "type": "TRANSIT",
+      "travelTimeSec": 240
+    },
+    {
+      "id": "transfer:L1:SP->L5:SP",
+      "source": "L1:SP",
+      "target": "L5:SP",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L5:SP->L1:SP",
+      "source": "L5:SP",
+      "target": "L1:SP",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:LH->L2:LH",
+      "source": "L1:LH",
+      "target": "L2:LH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L2:LH->L1:LH",
+      "source": "L2:LH",
+      "target": "L1:LH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L2:SA->L5:SA",
+      "source": "L2:SA",
+      "target": "L5:SA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L5:SA->L2:SA",
+      "source": "L5:SA",
+      "target": "L2:SA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:BAQ->L5:BAQ",
+      "source": "L1:BAQ",
+      "target": "L5:BAQ",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L5:BAQ->L1:BAQ",
+      "source": "L5:BAQ",
+      "target": "L1:BAQ",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L2:CAL->L3:CAL",
+      "source": "L2:CAL",
+      "target": "L3:CAL",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L3:CAL->L2:CAL",
+      "source": "L3:CAL",
+      "target": "L2:CAL",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L5:PA->L3:PA",
+      "source": "L5:PA",
+      "target": "L3:PA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L3:PA->L5:PA",
+      "source": "L3:PA",
+      "target": "L5:PA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:UCH->L3:UCH",
+      "source": "L1:UCH",
+      "target": "L3:UCH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L3:UCH->L1:UCH",
+      "source": "L3:UCH",
+      "target": "L1:UCH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L5:IRA->L3:IRA",
+      "source": "L5:IRA",
+      "target": "L3:IRA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L3:IRA->L5:IRA",
+      "source": "L3:IRA",
+      "target": "L5:IRA",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L3:NUN->L6:NUN",
+      "source": "L3:NUN",
+      "target": "L6:NUN",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L6:NUN->L3:NUN",
+      "source": "L6:NUN",
+      "target": "L3:NUN",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:LL->L6:LL",
+      "source": "L1:LL",
+      "target": "L6:LL",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L6:LL->L1:LL",
+      "source": "L6:LL",
+      "target": "L1:LL",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:TOB->L4:TOB",
+      "source": "L1:TOB",
+      "target": "L4:TOB",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L4:TOB->L1:TOB",
+      "source": "L4:TOB",
+      "target": "L1:TOB",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 180
+    },
+    {
+      "id": "transfer:L1:EC->B506:EC",
+      "source": "L1:EC",
+      "target": "B506:EC",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:B506:EC->L1:EC",
+      "source": "B506:EC",
+      "target": "L1:EC",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:L1:LH->B506:LH",
+      "source": "L1:LH",
+      "target": "B506:LH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:B506:LH->L1:LH",
+      "source": "B506:LH",
+      "target": "L1:LH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:L1:UCH->B506:UCH",
+      "source": "L1:UCH",
+      "target": "B506:UCH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:B506:UCH->L1:UCH",
+      "source": "B506:UCH",
+      "target": "L1:UCH",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:L1:BAQ->B506:BAQ",
+      "source": "L1:BAQ",
+      "target": "B506:BAQ",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    },
+    {
+      "id": "transfer:B506:BAQ->L1:BAQ",
+      "source": "B506:BAQ",
+      "target": "L1:BAQ",
+      "routeId": "TRANSFER",
+      "type": "TRANSFER",
+      "travelTimeSec": 210
+    }
+  ]
+}

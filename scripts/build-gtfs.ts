@@ -62,15 +62,15 @@ const TARGET_BUS_SHORT_NAMES = new Set(['506', '210', '401', '405', '507', '106'
 
 const METRO_COLORS: Record<string, string> = {
   L1: '#E1251B',  // Red
-  L2: '#F59E0B',  // Yellow/Gold
+  L2: '#F59E0B',  // Yellow
   L3: '#92400E',  // Brown
   L4: '#1D4ED8',  // Blue
-  L4A: '#38BDF8', // Light Blue
+  L4A: '#1D4ED8', // Blue
   L5: '#15803D',  // Green
-  L6: '#7E22CE',  // Purple
+  L6: '#EC4899',  // Pink
 };
 
-const DEFAULT_BUS_COLOR = '#EF4444'; // Red Movilidad
+const DEFAULT_BUS_COLOR = '#94A3B8'; // Neutral slate for surface bus corridors
 const TRANSFER_PENALTY_SEC = 180;    // 3 mins platform transfer
 const BUS_METRO_WALK_SEC = 210;      // 3.5 mins surface-to-station walk
 
@@ -454,8 +454,11 @@ function buildSyntheticSantiagoFallback(): SantiagoNetwork {
   const routes: Record<string, RouteInfo> = {
     L1: { id: 'L1', shortName: 'L1', longName: 'Línea 1 (San Pablo - Los Dominicos)', mode: 'METRO', color: '#E1251B', shapes: [] },
     L2: { id: 'L2', shortName: 'L2', longName: 'Línea 2 (Vespucio Norte - Hospital El Pino)', mode: 'METRO', color: '#F59E0B', shapes: [] },
+    L3: { id: 'L3', shortName: 'L3', longName: 'Línea 3 (Plaza Quilicura - Fernando Castillo Velasco)', mode: 'METRO', color: '#92400E', shapes: [] },
+    L4: { id: 'L4', shortName: 'L4', longName: 'Línea 4 (Tobalaba - Plaza de Puente Alto)', mode: 'METRO', color: '#1D4ED8', shapes: [] },
     L5: { id: 'L5', shortName: 'L5', longName: 'Línea 5 (Plaza de Maipú - Vicente Valdés)', mode: 'METRO', color: '#15803D', shapes: [] },
-    B506: { id: '506', shortName: '506', longName: 'Bus 506 (Corredor Alameda / Grecia)', mode: 'BUS', color: '#EF4444', shapes: [] },
+    L6: { id: 'L6', shortName: 'L6', longName: 'Línea 6 (Cerrillos - Los Leones)', mode: 'METRO', color: '#EC4899', shapes: [] },
+    B506: { id: '506', shortName: '506', longName: 'Bus 506 (Corredor Alameda / Grecia)', mode: 'BUS', color: '#94A3B8', shapes: [] },
   };
 
   const stations: Array<{ id: string; name: string; lat: number; lng: number; route: string; hub?: boolean }> = [
@@ -494,6 +497,34 @@ function buildSyntheticSantiagoFallback(): SantiagoNetwork {
     { id: 'L5:SI', name: 'Santa Isabel', lat: -33.4475, lng: -70.6305, route: 'L5' },
     { id: 'L5:IRA', name: 'Irarrázaval', lat: -33.4531, lng: -70.6285, route: 'L5' },
 
+    // Línea 3 Core (Brown)
+    { id: 'L3:CAL', name: 'Puente Cal y Canto', lat: -33.4333, lng: -70.6540, route: 'L3', hub: true },
+    { id: 'L3:PA', name: 'Plaza de Armas', lat: -33.4377, lng: -70.6502, route: 'L3', hub: true },
+    { id: 'L3:UCH', name: 'Universidad de Chile', lat: -33.4428, lng: -70.6481, route: 'L3', hub: true },
+    { id: 'L3:PAL', name: 'Parque Almagro', lat: -33.4525, lng: -70.6507, route: 'L3' },
+    { id: 'L3:MAT', name: 'Matta', lat: -33.4590, lng: -70.6373, route: 'L3' },
+    { id: 'L3:IRA', name: 'Irarrázaval', lat: -33.4533, lng: -70.6283, route: 'L3', hub: true },
+    { id: 'L3:MEY', name: 'Monseñor Eyzaguirre', lat: -33.4535, lng: -70.6164, route: 'L3' },
+    { id: 'L3:NUN', name: 'Ñuñoa', lat: -33.4543, lng: -70.6054, route: 'L3', hub: true },
+
+    // Línea 4 Core (Blue)
+    { id: 'L4:TOB', name: 'Tobalaba', lat: -33.4186, lng: -70.6014, route: 'L4', hub: true },
+    { id: 'L4:CC', name: 'Cristóbal Colón', lat: -33.4265, lng: -70.5912, route: 'L4' },
+    { id: 'L4:FB', name: 'Francisco Bilbao', lat: -33.4322, lng: -70.5844, route: 'L4' },
+    { id: 'L4:PG', name: 'Príncipe de Gales', lat: -33.4396, lng: -70.5784, route: 'L4' },
+    { id: 'L4:SB', name: 'Simón Bolívar', lat: -33.4465, lng: -70.5742, route: 'L4' },
+    { id: 'L4:PE', name: 'Plaza Egaña', lat: -33.4525, lng: -70.5711, route: 'L4' },
+
+    // Línea 6 Core (Pink)
+    { id: 'L6:CER', name: 'Cerrillos', lat: -33.4832, lng: -70.6956, route: 'L6' },
+    { id: 'L6:LV', name: 'Lo Valledor', lat: -33.4782, lng: -70.6808, route: 'L6' },
+    { id: 'L6:FRA', name: 'Franklin', lat: -33.4733, lng: -70.6494, route: 'L6' },
+    { id: 'L6:NUB', name: 'Ñuble', lat: -33.4673, lng: -70.6299, route: 'L6' },
+    { id: 'L6:EN', name: 'Estadio Nacional', lat: -33.4631, lng: -70.6126, route: 'L6' },
+    { id: 'L6:NUN', name: 'Ñuñoa', lat: -33.4545, lng: -70.6052, route: 'L6', hub: true },
+    { id: 'L6:IS', name: 'Inés de Suárez', lat: -33.4417, lng: -70.6053, route: 'L6' },
+    { id: 'L6:LL', name: 'Los Leones', lat: -33.4217, lng: -70.6092, route: 'L6', hub: true },
+
     // Bus 506 Alameda Bridge
     { id: 'B506:EC', name: 'Parada Estación Central (506)', lat: -33.4517, lng: -70.6785, route: 'B506' },
     { id: 'B506:LH', name: 'Parada Los Héroes (506)', lat: -33.4467, lng: -70.6602, route: 'B506' },
@@ -531,7 +562,10 @@ function buildSyntheticSantiagoFallback(): SantiagoNetwork {
 
   connectSequence(['L1:SP', 'L1:USACH', 'L1:EC', 'L1:LH', 'L1:LM', 'L1:UCH', 'L1:SL', 'L1:UC', 'L1:BAQ', 'L1:SAL', 'L1:MM', 'L1:PV', 'L1:LL', 'L1:TOB'], 'L1', 105);
   connectSequence(['L2:CAL', 'L2:SA', 'L2:LH', 'L2:TOES', 'L2:PO'], 'L2', 110);
+  connectSequence(['L3:CAL', 'L3:PA', 'L3:UCH', 'L3:PAL', 'L3:MAT', 'L3:IRA', 'L3:MEY', 'L3:NUN'], 'L3', 115);
+  connectSequence(['L4:TOB', 'L4:CC', 'L4:FB', 'L4:PG', 'L4:SB', 'L4:PE'], 'L4', 115);
   connectSequence(['L5:SP', 'L5:QN', 'L5:CUM', 'L5:SA', 'L5:PA', 'L5:BA', 'L5:BAQ', 'L5:PB', 'L5:SI', 'L5:IRA'], 'L5', 115);
+  connectSequence(['L6:CER', 'L6:LV', 'L6:FRA', 'L6:NUB', 'L6:EN', 'L6:NUN', 'L6:IS', 'L6:LL'], 'L6', 115);
   connectSequence(['B506:EC', 'B506:LH', 'B506:UCH', 'B506:BAQ'], 'B506', 240);
 
   const linkBidirectional = (a: string, b: string, sec: number) => {
@@ -546,6 +580,13 @@ function buildSyntheticSantiagoFallback(): SantiagoNetwork {
   linkBidirectional('L1:LH', 'L2:LH', TRANSFER_PENALTY_SEC);
   linkBidirectional('L2:SA', 'L5:SA', TRANSFER_PENALTY_SEC);
   linkBidirectional('L1:BAQ', 'L5:BAQ', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L2:CAL', 'L3:CAL', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L5:PA', 'L3:PA', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L1:UCH', 'L3:UCH', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L5:IRA', 'L3:IRA', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L3:NUN', 'L6:NUN', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L1:LL', 'L6:LL', TRANSFER_PENALTY_SEC);
+  linkBidirectional('L1:TOB', 'L4:TOB', TRANSFER_PENALTY_SEC);
 
   // Bus 506 surface-to-Metro bridges
   linkBidirectional('L1:EC', 'B506:EC', BUS_METRO_WALK_SEC);

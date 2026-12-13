@@ -281,7 +281,7 @@ export default function SimulatorShell() {
     return (
       <main className="flex h-screen w-screen items-center justify-center bg-slate-950 text-slate-300">
         <div className="flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 px-5 py-3.5 text-sm shadow-2xl">
-          <span className="h-2.5 w-2.5 animate-ping rounded-full bg-cyan-400" />
+          <span className="h-2.5 w-2.5 animate-ping rounded-full bg-slate-200" />
           Loading Santiago Flow transit graph...
         </div>
       </main>

@@ -311,11 +311,11 @@ export default function TransitMap({
               'line-color': [
                 'case',
                 ['boolean', ['get', 'rerouted'], false],
-                '#F59E0B',
-                '#22D3EE',
+                '#EF4444',
+                '#FFFFFF',
               ],
-              'line-width': 11,
-              'line-opacity': 0.45,
+              'line-width': 10,
+              'line-opacity': 0.35,
               'line-blur': 4,
             }}
           />
@@ -325,8 +325,8 @@ export default function TransitMap({
             layout={{ 'line-join': 'round', 'line-cap': 'round' }}
             paint={{
               'line-color': '#F8FAFC',
-              'line-width': 4,
-              'line-opacity': 0.98,
+              'line-width': 3.5,
+              'line-opacity': 0.96,
             }}
           />
         </Source>
@@ -340,27 +340,27 @@ export default function TransitMap({
               'circle-radius': [
                 'case',
                 ['boolean', ['get', 'rerouted'], false],
-                3.6,
-                2.2,
+                3.2,
+                2.0,
               ],
               'circle-color': [
                 'case',
                 ['boolean', ['get', 'rerouted'], false],
-                '#FBBF24',
-                '#38BDF8',
+                '#EF4444',
+                '#CBD5E1',
               ],
               'circle-opacity': [
                 'case',
                 ['boolean', ['get', 'rerouted'], false],
-                0.9,
-                0.45,
+                0.85,
+                0.35,
               ],
               'circle-blur': 0.3,
             }}
           />
         </Source>
 
-        {/* 4. Stations (dynamic passengerLoad pulse glow + closed crimson rings) */}
+        {/* 4. Stations (dynamic passengerLoad pulse glow + closed danger-zone red rings) */}
         <Source id="stations-source" type="geojson" data={EMPTY_FC}>
           <Layer
             id="stations-glow-layer"
@@ -369,19 +369,19 @@ export default function TransitMap({
               'circle-radius': [
                 '+',
                 8,
-                ['*', ['coalesce', ['get', 'passengerLoad'], 0.15], 18],
+                ['*', ['coalesce', ['get', 'passengerLoad'], 0.15], 16],
               ],
               'circle-color': [
                 'case',
                 ['boolean', ['get', 'isClosed'], false],
-                '#FF2A5F',
+                '#EF4444',
                 ['get', 'color'],
               ],
               'circle-opacity': [
                 'case',
                 ['boolean', ['get', 'isClosed'], false],
                 0.55,
-                ['*', ['coalesce', ['get', 'passengerLoad'], 0.15], 0.55],
+                ['*', ['coalesce', ['get', 'passengerLoad'], 0.15], 0.45],
               ],
               'circle-blur': 0.85,
             }}
@@ -396,9 +396,9 @@ export default function TransitMap({
                 9,
                 ['*', ['coalesce', ['get', 'passengerLoad'], 0.9], 6],
               ],
-              'circle-color': 'rgba(255, 42, 95, 0.18)',
+              'circle-color': 'rgba(239, 68, 68, 0.18)',
               'circle-stroke-width': 2.5,
-              'circle-stroke-color': '#FF2A5F',
+              'circle-stroke-color': '#EF4444',
             }}
           />
           <Layer
@@ -420,11 +420,11 @@ export default function TransitMap({
               'circle-color': [
                 'case',
                 ['boolean', ['get', 'isClosed'], false],
-                '#FF2A5F',
+                '#EF4444',
                 ['boolean', ['get', 'isOrigin'], false],
-                '#22D3EE',
+                '#FFFFFF',
                 ['boolean', ['get', 'isDestination'], false],
-                '#A855F7',
+                '#94A3B8',
                 '#0F172A',
               ],
               'circle-stroke-width': [
@@ -440,9 +440,9 @@ export default function TransitMap({
               'circle-stroke-color': [
                 'case',
                 ['boolean', ['get', 'isClosed'], false],
-                '#FFF1F2',
+                '#FEE2E2',
                 ['boolean', ['get', 'isOrigin'], false],
-                '#FFFFFF',
+                '#0F172A',
                 ['boolean', ['get', 'isDestination'], false],
                 '#FFFFFF',
                 ['get', 'color'],
@@ -464,7 +464,7 @@ export default function TransitMap({
               'text-color': [
                 'case',
                 ['boolean', ['get', 'isClosed'], false],
-                '#FDA4AF',
+                '#FCA5A5',
                 '#CBD5E1',
               ],
               'text-halo-color': '#020617',
@@ -509,7 +509,7 @@ export default function TransitMap({
                   </h3>
                 </div>
                 {closedNodeIds.has(inspectedStation.id) && (
-                  <span className="rounded bg-rose-500/20 px-1.5 py-0.5 text-[10px] font-bold uppercase text-rose-300">
+                  <span className="rounded bg-red-500/20 px-1.5 py-0.5 text-[10px] font-bold uppercase text-red-300">
                     Closed
                   </span>
                 )}
@@ -522,7 +522,7 @@ export default function TransitMap({
                     onSelectOrigin(inspectedStation.id);
                     setInspectedStation(null);
                   }}
-                  className="rounded-lg bg-cyan-500/20 px-2 py-1.5 text-xs font-medium text-cyan-200 transition hover:bg-cyan-500/35"
+                  className="rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-xs font-medium text-slate-100 transition hover:bg-slate-800"
                 >
                   Set Origin
                 </button>
@@ -532,7 +532,7 @@ export default function TransitMap({
                     onSelectDestination(inspectedStation.id);
                     setInspectedStation(null);
                   }}
-                  className="rounded-lg bg-purple-500/20 px-2 py-1.5 text-xs font-medium text-purple-200 transition hover:bg-purple-500/35"
+                  className="rounded-lg border border-slate-700 bg-slate-900 px-2 py-1.5 text-xs font-medium text-slate-100 transition hover:bg-slate-800"
                 >
                   Set Dest
                 </button>
@@ -546,13 +546,13 @@ export default function TransitMap({
                 }}
                 className={`mt-1.5 w-full rounded-lg px-2 py-1.5 text-xs font-semibold transition ${
                   closedNodeIds.has(inspectedStation.id)
-                    ? 'bg-emerald-500/20 text-emerald-200 hover:bg-emerald-500/35'
-                    : 'bg-rose-500/20 text-rose-200 hover:bg-rose-500/35'
+                    ? 'border border-slate-700 bg-slate-800 text-slate-100 hover:bg-slate-700'
+                    : 'bg-red-600/85 text-white hover:bg-red-600'
                 }`}
               >
                 {closedNodeIds.has(inspectedStation.id)
                   ? 'Restore Station'
-                  : 'Shut Down Station (Chaos)'}
+                  : 'Shut Down Station (Danger)'}
               </button>
             </div>
           </Popup>

@@ -23,8 +23,8 @@ describe('Santiago Flow Dijkstra Pathfinder', () => {
     expect(result.steps[0].routeShortName).toBe('L1');
   });
 
-  it('computes multi-line transfer routing (Estación Central -> Irarrázaval)', () => {
-    const result = findShortestPath(network, 'L1:EC', 'L5:IRA');
+  it('computes multi-line transfer routing (Estación Central -> Parque Bustamante)', () => {
+    const result = findShortestPath(network, 'L1:EC', 'L5:PB');
 
     expect(result.status).toBe('OK');
     expect(result.transfersCount).toBe(1);
@@ -32,6 +32,15 @@ describe('Santiago Flow Dijkstra Pathfinder', () => {
     expect(result.pathNodes.some((n) => n.id === 'L1:BAQ')).toBe(true);
     expect(result.pathNodes.some((n) => n.id === 'L5:BAQ')).toBe(true);
     expect(result.steps.some((s) => s.type === 'TRANSFER')).toBe(true);
+  });
+
+  it('routes across all 6 Metro lines including L3, L4, and L6', () => {
+    const l6ToL4 = findShortestPath(network, 'L6:CER', 'L4:PE');
+
+    expect(l6ToL4.status).toBe('OK');
+    expect(l6ToL4.transfersCount).toBeGreaterThanOrEqual(2);
+    expect(l6ToL4.pathNodes[0].id).toBe('L6:CER');
+    expect(l6ToL4.pathNodes[l6ToL4.pathNodes.length - 1].id).toBe('L4:PE');
   });
 
   it('reroutes via Bus 506 bridge or L2/L5 loop when Universidad de Chile (L1:UCH) is closed', () => {
@@ -80,9 +89,9 @@ describe('Santiago Flow Dijkstra Pathfinder', () => {
     expect(withoutBus.status).toBe('NO_ROUTE');
   });
 
-  it('reroutes around Baquedano (L1:BAQ) outage for Estación Central -> Irarrázaval', () => {
+  it('reroutes around Baquedano (L1:BAQ) outage for Estación Central -> Parque Bustamante', () => {
     const closedNodeIds = new Set(['L1:BAQ']);
-    const result = findShortestPath(network, 'L1:EC', 'L5:IRA', {
+    const result = findShortestPath(network, 'L1:EC', 'L5:PB', {
       closedNodeIds,
       allowBusBridges: true,
     });
@@ -90,7 +99,7 @@ describe('Santiago Flow Dijkstra Pathfinder', () => {
     expect(result.status).toBe('OK');
     expect(result.reroutedDueToChaos).toBe(true);
     expect(result.pathNodes.some((n) => n.id === 'L1:BAQ')).toBe(false);
-    expect(result.pathNodes.some((n) => n.id === 'L5:IRA')).toBe(true);
+    expect(result.pathNodes.some((n) => n.id === 'L5:PB')).toBe(true);
     expect(result.computeTimeMs).toBeLessThan(50);
   });
 

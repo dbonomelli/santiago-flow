@@ -275,11 +275,12 @@ export class TransitSimulator {
     closedNodeIds: ReadonlySet<string>,
     allowBusBridges: boolean
   ): void {
+    const existingById = new Map(this.commuters.map((c) => [c.id, c]));
     const updated: SimulatedCommuter[] = [];
     const targetCount = DENSITY_COMMUTERS[this.currentDensity];
 
     for (let i = 0; i < targetCount; i++) {
-      const existing = this.commuters[i];
+      const existing = existingById.get(`c:${i}`);
       const next = this.createCommuter(
         i,
         closedNodeIds,

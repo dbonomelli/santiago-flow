@@ -174,19 +174,20 @@ export class TransitSimulator {
       );
 
       for (const node of routeNodes) {
-        let bestEntryIdx = 0;
-        let bestProj = projectStationToPolylineWithDist(entries[0].polyline, node);
-        for (let sIdx = 1; sIdx < entries.length; sIdx++) {
-          const proj = projectStationToPolylineWithDist(entries[sIdx].polyline, node);
-          if (proj.dist < bestProj.dist) {
-            bestProj = proj;
-            bestEntryIdx = sIdx;
+        const projections = entries.map((entry) =>
+          projectStationToPolylineWithDist(entry.polyline, node)
+        );
+        const minDist = Math.min(...projections.map((p) => p.dist));
+        const threshold = Math.max(minDist * 1.5, 0.0012);
+
+        for (let sIdx = 0; sIdx < entries.length; sIdx++) {
+          if (projections[sIdx].dist <= threshold) {
+            entries[sIdx].stations.push({
+              nodeId: node.id,
+              progress: projections[sIdx].progress,
+            });
           }
         }
-        entries[bestEntryIdx].stations.push({
-          nodeId: node.id,
-          progress: bestProj.progress,
-        });
       }
 
       for (const entry of entries) {

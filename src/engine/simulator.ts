@@ -91,7 +91,15 @@ function samplePolyline(poly: PolylineData, t: number): [number, number] {
   return coords[coords.length - 1];
 }
 
-function projectStationToPolyline(poly: PolylineData, station: StationNode): number {
+interface RouteShapeEntry {
+  polyline: PolylineData;
+  stations: Array<{ nodeId: string; progress: number }>;
+}
+
+function projectStationToPolylineWithDist(
+  poly: PolylineData,
+  station: StationNode
+): { progress: number; dist: number } {
   let bestDist = Infinity;
   let bestProgress = 0;
 
@@ -103,7 +111,7 @@ function projectStationToPolyline(poly: PolylineData, station: StationNode): num
       bestProgress = poly.cumDist[i] / poly.totalDist;
     }
   }
-  return bestProgress;
+  return { progress: bestProgress, dist: bestDist };
 }
 
 const HIGH_TRAFFIC_OD_PAIRS: Array<[string, string]> = [
@@ -136,8 +144,7 @@ export class TransitSimulator {
   private vehicles: SimulatedVehicle[] = [];
   private commuters: SimulatedCommuter[] = [];
   private passengerLoads = new Map<string, number>();
-  private routePolylines = new Map<string, PolylineData>();
-  private routeStationProjections = new Map<string, Array<{ nodeId: string; progress: number }>>();
+  private routeShapes = new Map<string, RouteShapeEntry[]>();
   private currentDensity: TrafficDensity = 'RUSH_HOUR';
   private lastClosedSignature = '';
   private lastAllowBusBridges = true;
@@ -154,19 +161,39 @@ export class TransitSimulator {
     }
 
     for (const [routeKey, route] of Object.entries(network.routes)) {
-      const shape = route.shapes[0];
-      if (!shape || shape.length < 2) continue;
-      const poly = buildPolyline(shape);
-      this.routePolylines.set(routeKey, poly);
+      const validShapes = route.shapes.filter((s) => s && s.length >= 2);
+      if (validShapes.length === 0) continue;
 
-      const projections = Object.values(network.nodes)
-        .filter((n) => n.routes.includes(route.id) || n.routes.includes(routeKey))
-        .map((n) => ({
-          nodeId: n.id,
-          progress: projectStationToPolyline(poly, n),
-        }))
-        .sort((a, b) => a.progress - b.progress);
-      this.routeStationProjections.set(routeKey, projections);
+      const entries: RouteShapeEntry[] = validShapes.map((shape) => ({
+        polyline: buildPolyline(shape),
+        stations: [],
+      }));
+
+      const routeNodes = Object.values(network.nodes).filter(
+        (n) => n.routes.includes(route.id) || n.routes.includes(routeKey)
+      );
+
+      for (const node of routeNodes) {
+        let bestEntryIdx = 0;
+        let bestProj = projectStationToPolylineWithDist(entries[0].polyline, node);
+        for (let sIdx = 1; sIdx < entries.length; sIdx++) {
+          const proj = projectStationToPolylineWithDist(entries[sIdx].polyline, node);
+          if (proj.dist < bestProj.dist) {
+            bestProj = proj;
+            bestEntryIdx = sIdx;
+          }
+        }
+        entries[bestEntryIdx].stations.push({
+          nodeId: node.id,
+          progress: bestProj.progress,
+        });
+      }
+
+      for (const entry of entries) {
+        entry.stations.sort((a, b) => a.progress - b.progress);
+      }
+
+      this.routeShapes.set(routeKey, entries);
     }
 
     this.spawnVehicles(initialDensity);
@@ -178,15 +205,15 @@ export class TransitSimulator {
     const nextVehicles: SimulatedVehicle[] = [];
 
     for (const [routeKey, route] of Object.entries(this.network.routes)) {
-      const poly = this.routePolylines.get(routeKey);
-      if (!poly) continue;
-      const routeStations = this.routeStationProjections.get(routeKey) ?? [];
+      const shapes = this.routeShapes.get(routeKey);
+      if (!shapes || shapes.length === 0) continue;
       const baseSpeed = route.mode === 'METRO' ? 0.042 : 0.026;
 
       for (let i = 0; i < countPerRoute; i++) {
+        const shapeEntry = shapes[i % shapes.length];
         const progress = (i + 0.5) / countPerRoute;
-        const direction: 1 | -1 = i % 2 === 0 ? 1 : -1;
-        const [lng, lat] = samplePolyline(poly, progress);
+        const direction: 1 | -1 = shapes.length > 1 ? 1 : i % 2 === 0 ? 1 : -1;
+        const [lng, lat] = samplePolyline(shapeEntry.polyline, progress);
 
         nextVehicles.push({
           id: `${routeKey}:v${i}`,
@@ -195,14 +222,14 @@ export class TransitSimulator {
           routeShortName: route.shortName,
           mode: route.mode,
           color: route.color,
-          polyline: poly,
+          polyline: shapeEntry.polyline,
           progress,
           direction,
           speedPerSec: baseSpeed * (0.92 + ((i * 17) % 10) * 0.016),
           lng,
           lat,
           halted: false,
-          routeStations,
+          routeStations: shapeEntry.stations,
         });
       }
     }
